@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**t0uch9r455/t0uch9r455** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm @t0uch9r455. Here are a few projects from my GitHub:
 
-Here are some ideas to get you started:
+## Project Summary
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [**cloud-info-service**](https://github.com/t0uch9r455/cloud-info-service)  
+  Infrastructure-focused project (HCL) for cloud information/service work.
+
+- [**ejpt**](https://github.com/t0uch9r455/ejpt)  
+  A repository of eJPT study notes and related learning material.
+
+- [**neatnote**](https://github.com/t0uch9r455/neatnote)  
+  A JavaScript project for note-related tooling and experiments.
+
+- [**t0uch9r455.github.io**](https://github.com/t0uch9r455/t0uch9r455.github.io)  
+  Source for my GitHub Pages site.
